@@ -849,3 +849,6 @@ body.has-panel .foot{opacity:0}
   .pcard:nth-child(even){translate:0 0}
   .pcard h3{font-size:24px}.pcard p{font-size:15px}
 }
+
+.pgrid .pcard:last-child:nth-child(odd){grid-column:1/-1;translate:0 0}
+.pgrid .pcard:last-child:nth-child(odd) .pic{height:130px}

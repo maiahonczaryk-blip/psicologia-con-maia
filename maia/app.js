@@ -210,6 +210,7 @@
   ];
   const skills = [
     { n: 'Productividad y KPIs', g: 0, d: 'Hoy me dedico a la productividad: medir lo que importa, seguir indicadores clave (KPIs y OKRs) y convertirlos en mejoras reales para personas y equipos.', t: ['Productividad', 'KPIs', 'OKRs'] },
+    { n: 'Optimización y diseño de procesos', g: 0, d: 'Reviso cómo se hacen las cosas, optimizo los procesos que ya existen y diseño los que hacen falta, con responsables, pasos claros e indicadores, y los automatizo cuando tiene sentido.', t: ['Procesos', 'Mejora continua', 'Automatización'] },
     { n: 'Adaptabilidad y gestión del cambio', g: 0, d: 'Creo que la forma de ser competitivos hoy es adaptarse: ayudo a personas y equipos a incorporar nuevas herramientas y hábitos con naturalidad.', t: ['Cambio', 'Hábitos', 'Competitividad'] },
     { n: 'HR Business Partnering', g: 0, d: 'Socia estratégica de la dirección: alineo el desarrollo de las personas con los objetivos de negocio (P&L).', t: ['Estrategia', 'P&L'] },
     { n: 'Talent Acquisition E2E', g: 0, d: 'Headhunting de perfiles estratégicos, de la búsqueda al cierre, con evaluación psicotécnica y culture fit.', t: ['Headhunting', 'Sourcing'] },
