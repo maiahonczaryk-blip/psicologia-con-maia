@@ -137,3 +137,10 @@ body::after{background:var(--pink);opacity:.45}
   .hubtext .btns .btn{flex:1 1 100%}
   .pill-nav .pn-cv{padding:8px 11px;font-size:10px;letter-spacing:.1em}
 }
+
+/* inicio simple */
+.hubtext .lead{font-size:19px;max-width:440px;margin:14px 0 26px}
+@media(min-width:1101px){
+  .xv .hubtext{top:calc(50vh - 150px)}
+  .xv .hubtext h1{font-size:clamp(40px,4.4vw,64px)!important;line-height:1.04}
+}

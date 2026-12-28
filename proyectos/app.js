@@ -40,8 +40,8 @@
   });
 
   /* ---------- Navegación: la minifigura camina y se abre el panel ---------- */
-  const order = ['hacer', 'habilidades', 'ruta', 'xilema', 'proyectos', 'speaker', 'formacion', 'contacto'];
-  const names = { hacer: 'Qué aporto', habilidades: 'Habilidades', ruta: 'Trayectoria', xilema: 'Xilema', proyectos: 'Proyectos', speaker: 'Speaker', formacion: 'Formación', contacto: 'Contacto' };
+  const order = ['hacer', 'habilidades', 'ruta', 'proyectos', 'speaker', 'formacion'];
+  const names = { hacer: 'Qué aporto', habilidades: 'Habilidades', ruta: 'Trayectoria', proyectos: 'Proyectos', speaker: 'Speaker', formacion: 'Formación' };
   const panels = {}; order.forEach(id => panels[id] = $('#p-' + id));
   order.forEach((id, i) => {
     const nav = document.createElement('div'); nav.className = 'p-nav';
@@ -49,7 +49,7 @@
     nav.innerHTML = `<button data-go="${pv}">← ${names[pv]}</button><button data-go="inicio">🏠 Al mundo</button><button data-go="${nx}">${names[nx]} →</button>`;
     panels[id].appendChild(nav);
   });
-  const figs = { hacer: ['present', 'thumbs'], habilidades: ['celebrate', 'tablet'], ruta: ['point', 'wave'], xilema: ['tablet', 'point'], proyectos: ['thumbs', 'present'], speaker: ['present', 'celebrate'], formacion: ['think', 'celebrate'], contacto: ['wave', 'coffee'] };
+  const figs = { hacer: ['present', 'thumbs'], habilidades: ['celebrate', 'tablet'], ruta: ['point', 'wave'], proyectos: ['thumbs', 'present'], speaker: ['present', 'celebrate'], formacion: ['think', 'celebrate'] };
   order.forEach(id => {
     const w = document.createElement('div'); w.className = 'pose-fig'; w.setAttribute('aria-hidden', 'true');
     const tg = document.createElement('span'); tg.className = 'figtag'; tg.textContent = 'La MaIA'; w.appendChild(tg);

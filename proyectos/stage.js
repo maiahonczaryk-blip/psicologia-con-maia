@@ -17,16 +17,12 @@
       ico: I('<path d="M20 4l3.6 9.4L33 17l-9.4 3.6L20 30l-3.6-9.4L7 17l9.4-3.6z"/><path d="M31 27l1.3 3.2L35.5 31.5l-3.2 1.3L31 36l-1.3-3.2-3.2-1.3 3.2-1.3z"/>') },
     { id: 'ruta', num: '03', name: 'Trayectoria', sub: 'De la selección al HRBP', c: 'var(--pink)', pose: 'point',
       ico: I('<path d="M20 5v31"/><path d="M20 9h11l3 4-3 4H20M20 20H9l-3 4 3 4h11"/>') },
-    { id: 'xilema', num: '04', name: 'Xilema', sub: 'Consultoría internacional', c: 'var(--blue)', dark: 1, pose: 'tablet',
-      ico: I('<circle cx="20" cy="20" r="14"/><path d="M6 20h28M20 6c5 5 5 23 0 28M20 6c-5 5-5 23 0 28"/>') },
-    { id: 'proyectos', num: '05', name: 'Proyectos', sub: 'People Analytics, apps e IA', c: 'var(--sun)', pose: 'thumbs',
+    { id: 'proyectos', num: '04', name: 'Proyectos', sub: 'People Analytics, apps e IA', c: 'var(--sun)', pose: 'thumbs',
       ico: I('<path d="M6 34h28"/><rect x="9" y="20" width="6" height="14" rx="1.5"/><rect x="17" y="10" width="6" height="24" rx="1.5"/><rect x="25" y="16" width="6" height="18" rx="1.5"/>') },
-    { id: 'speaker', num: '06', name: 'Speaker', sub: 'Ponencias y eventos', c: 'var(--sun)', pose: 'present',
+    { id: 'speaker', num: '05', name: 'Speaker', sub: 'Ponencias y eventos', c: 'var(--sun)', pose: 'present',
       ico: I('<rect x="14" y="4" width="12" height="20" rx="6"/><path d="M9 20a11 11 0 0 0 22 0M20 31v5M14 36h12"/>') },
-    { id: 'formacion', num: '07', name: 'Formación', sub: 'Máster y tesis publicada', c: '#fff', pose: 'think',
-      ico: I('<path d="M3 15l17-8 17 8-17 8z"/><path d="M10 19v8c0 3 20 3 20 0v-8M37 15v10"/>') },
-    { id: 'contacto', num: '08', name: 'Contacto', sub: 'Hablemos', c: 'var(--pink)', pose: 'wave',
-      ico: I('<rect x="5" y="9" width="30" height="22" rx="3"/><path d="M5 12l15 11 15-11"/>') }
+    { id: 'formacion', num: '06', name: 'Formación', sub: 'Máster y tesis publicada', c: '#fff', pose: 'think',
+      ico: I('<path d="M3 15l17-8 17 8-17 8z"/><path d="M10 19v8c0 3 20 3 20 0v-8M37 15v10"/>') }
   ];
   var N = ST.length, byId = {};
   ST.forEach(function (s, i) {
