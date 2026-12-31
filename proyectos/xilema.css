@@ -144,3 +144,5 @@ body::after{background:var(--pink);opacity:.45}
   .xv .hubtext{top:calc(50vh - 150px)}
   .xv .hubtext h1{font-size:clamp(40px,4.4vw,64px)!important;line-height:1.04}
 }
+
+.rcard .prev{display:inline-block;margin-left:8px;border:1px solid rgba(9,49,141,.4);color:var(--blue);padding:1px 10px;border-radius:99px;font-size:11px;letter-spacing:.08em;text-transform:none}

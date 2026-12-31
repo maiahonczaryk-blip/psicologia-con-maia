@@ -172,13 +172,13 @@
   /* ---------- Carretera de la trayectoria ---------- */
   const road = $('#roadPath'), mk = $('#marker');
   const stops = $$('.stop'), rcards = $$('.rcard');
-  const fr = [.03, .34, .66, .985], len = road.getTotalLength(), VB = [1000, 260];
+  const fr = [.03, .26, .5, .74, .985], len = road.getTotalLength(), VB = [1000, 260];
   const ptAt = (f) => road.getPointAtLength(len * f);
   stops.forEach((s, i) => { const p = ptAt(fr[i]); s.style.setProperty('--x', (p.x / VB[0] * 100) + '%'); s.style.setProperty('--y', (p.y / VB[1] * 100) + '%'); });
-  let curF = fr[3], anim = 0;
+  let curF = fr[4], anim = 0;
   const placeMk = (f) => { const p = ptAt(f); mk.style.left = (p.x / VB[0] * 100) + '%'; mk.style.top = (p.y / VB[1] * 100) + '%'; };
   placeMk(curF);
-  const mkImg = $('#mkImg'), mkPoses = ['think', 'present', 'point', 'tablet'];
+  const mkImg = $('#mkImg'), mkPoses = ['think', 'present', 'point', 'coffee', 'tablet'];
   function goStop(i) {
     if (mkImg) { mkImg.src = 'assets/avatar/' + mkPoses[i] + '.png'; mk.classList.remove('swap'); void mk.offsetWidth; mk.classList.add('swap'); }
     stops.forEach((s, k) => s.classList.toggle('on', k === i));
