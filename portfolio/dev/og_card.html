@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>OG Card · Maia B. Honczaryk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1200px;
+    height: 627px;
+    overflow: hidden;
+    font-family: 'Instrument Sans', system-ui, sans-serif;
+    background: #FDFBF7;
+    color: #09318D;
+  }
+  .card {
+    position: relative;
+    width: 1200px;
+    height: 627px;
+    background:
+      radial-gradient(640px 520px at 88% 20%, #F8EAF2 0%, rgba(248,234,242,0) 70%),
+      radial-gradient(520px 440px at 14% 92%, #EED2E2 0%, rgba(238,210,226,0) 68%),
+      #FDFBF7;
+    display: flex;
+    align-items: center;
+    padding: 54px 64px;
+    border: 14px solid #EED2E2;
+  }
+  .left {
+    flex: 1 1 auto;
+    max-width: 670px;
+    z-index: 2;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #09318D;
+    background: #fff;
+    border: 1.5px solid #09318D;
+    border-radius: 999px;
+    padding: 7px 16px;
+    margin-bottom: 24px;
+    box-shadow: 3px 3px 0 #09318D;
+  }
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #D9538A;
+  }
+  h1 {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 1.04;
+    letter-spacing: -0.01em;
+    color: #09318D;
+    margin-bottom: 16px;
+  }
+  h1 em {
+    font-style: italic;
+    color: #C23B75;
+  }
+  .sub {
+    font-size: 21px;
+    line-height: 1.45;
+    color: #25304F;
+    font-weight: 500;
+    margin-bottom: 26px;
+  }
+  .tags {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 8px;
+    margin-bottom: 32px;
+  }
+  .tag {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #09318D;
+    background: #F8EAF2;
+    border: 1.2px solid rgba(9, 49, 141, 0.25);
+    padding: 6px 13px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .cta-row {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #09318D;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 13px 24px;
+    border-radius: 999px;
+    letter-spacing: 0.02em;
+  }
+  .url {
+    font-size: 16px;
+    font-weight: 600;
+    color: #5D6786;
+  }
+  .right {
+    position: relative;
+    width: 420px;
+    height: 100%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+  .blob {
+    position: absolute;
+    width: 370px;
+    height: 370px;
+    border-radius: 50%;
+    background: #EED2E2;
+    bottom: 26px;
+    right: 12px;
+    border: 2px solid #09318D;
+  }
+  .me {
+    position: relative;
+    z-index: 2;
+    height: 495px;
+    width: auto;
+    object-fit: contain;
+    margin-bottom: -54px;
+    filter: drop-shadow(0 12px 24px rgba(9, 49, 141, 0.14));
+  }
+  .av-badge {
+    position: absolute;
+    z-index: 3;
+    left: -18px;
+    bottom: 34px;
+    width: 122px;
+    height: 122px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2.5px solid #09318D;
+    box-shadow: 4px 4px 0 #09318D;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+  .av-badge img {
+    width: 112%;
+    height: auto;
+    margin-bottom: -10px;
+  }
+  .note {
+    position: absolute;
+    z-index: 4;
+    top: 20px;
+    left: 16px;
+    background: #FFF6CC;
+    color: #09318D;
+    font-family: 'Caveat', cursive;
+    font-size: 24px;
+    line-height: 1.1;
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: 1.5px solid rgba(9, 49, 141, 0.28);
+    box-shadow: 3px 4px 10px rgba(9, 49, 141, 0.12);
+    transform: rotate(-4deg);
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="left">
+      <div class="eyebrow"><span class="dot"></span>Portfolio interactivo · Maia B. Honczaryk</div>
+      <h1>Personas, datos e IA<br><em>jugando del mismo lado.</em></h1>
+      <p class="sub">HR Business Partner · Coach de negocios · Psicóloga Organizacional</p>
+      <div class="tags">
+        <span class="tag">People Operations</span>
+        <span class="tag">People Analytics</span>
+        <span class="tag">Employee Experience</span>
+        <span class="tag">No-code &amp; IA</span>
+      </div>
+      <div class="cta-row">
+        <span class="cta">Explorar portfolio →</span>
+        <span class="url">www.xilema.net/maia</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="blob"></div>
+      <div class="note">¡Hola! Entra a ver<br>cómo trabajo ✨</div>
+      <img class="me" src="../assets/maia.png" alt="Maia B. Honczaryk">
+    </div>
+  </div>
+</body>
+</html>
