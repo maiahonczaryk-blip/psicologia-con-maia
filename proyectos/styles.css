@@ -852,3 +852,6 @@ body.has-panel .foot{opacity:0}
 
 .pgrid .pcard:last-child:nth-child(odd){grid-column:1/-1;translate:0 0}
 .pgrid .pcard:last-child:nth-child(odd) .pic{height:130px}
+
+.edu-grid .ecard.certs{grid-column:1/-1;rotate:-.5deg}
+.edu-grid .ecard.certs h3{font-size:22px}
