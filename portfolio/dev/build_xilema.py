@@ -40,7 +40,6 @@ rep('<body class="hub">', '<body class="hub xv">\n<svg width="0" height="0" styl
 # ---------- navegación ----------
 rx(r'<a href="#inicio" data-go="inicio" class="pn-brand"[^>]*>Maia</a>', '<a href="/" class="pn-brand" aria-label="Xilema by Maia, volver a la web"><svg class="pn-logo" viewBox="0 0 400 150" aria-hidden="true"><use href="#xlogo"/></svg></a>\n  <a href="#inicio" data-go="inicio">Inicio</a>')
 rx(r'<a href="assets/CV-Maia-Honczaryk.pdf" class="pn-cv" download>CV ↓</a>', '<a href="%s" class="pn-cv" target="_blank" rel="noopener">Primera sesión</a>' % BOOK)
-rep('<a href="#xilema" data-go="xilema"><svg viewBox="0 0 24 24"><circle', '<a href="#xilema" data-go="xilema"><svg viewBox="0 0 24 24"><circle')  # tabbar ya tiene Xilema
 
 # ---------- inicio ----------
 rx(r'<span class="badge"><i></i> Ahora en RE/MAX Inmomás</span>', '<span class="badge"><i></i> Xilema by Maia · consultoría internacional por proyectos</span>')
@@ -109,7 +108,6 @@ rx(r'<footer class="foot">.*?</footer>', '<footer class="foot">© 2026 Xilema by
 # ---------- versión simple: sin Xilema ni Contacto (la web ya los tiene) ----------
 rx(r'<a href="#xilema" data-go="xilema">Xilema</a>\s*', '')
 rx(r'<a href="#contacto" data-go="contacto">Contacto</a>\s*', '')
-rx(r'<a href="#xilema" data-go="xilema"><svg viewBox="0 0 24 24"><circle.*?</svg>Xilema</a>\s*', '<a href="#proyectos" data-go="proyectos"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Proyectos</a>\n  ')
 rx(r'<a href="#contacto" data-go="contacto"><svg viewBox="0 0 24 24">(<path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/>)</svg>Hablemos</a>', '<a href="/#agenda"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>Contacto</a>')
 rx(r'\s*<a class="link" href="#xilema" data-go="xilema">Ver Xilema →</a>', '')
 rep('<a href="#contacto" data-go="contacto" class="btn solid sm">Hablemos</a>', '<a href="/#agenda" class="btn solid sm">Hablemos</a>')
