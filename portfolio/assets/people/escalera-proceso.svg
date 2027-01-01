@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 290" fill="none" stroke="#09318D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="215" cy="62" r="22" fill="#FCFFFF" fill-opacity=".7"/>
+  <circle cx="215" cy="62" r="32" stroke-dasharray="2 5"/>
+  <path d="M20 250H85V215H135V180H185V145H235V110H285"/>
+  <circle cx="52" cy="198" r="6"/>
+  <path d="M52 206C44 224 44 238 40 250M52 206C60 224 60 238 64 250"/>
+  <circle cx="110" cy="164" r="6.5"/>
+  <path d="M110 173C102 190 102 203 98 215M110 173C118 190 118 203 122 215"/>
+  <circle cx="160" cy="130" r="8" fill="#EED2E2"/>
+  <path d="M160 139C146 158 145 170 140 180H180C175 170 174 158 160 139Z" fill="#FCFFFF" fill-opacity=".6"/>
+  <path d="M156 150C170 142 182 130 192 104"/>
+  <circle cx="262" cy="80" r="5.5"/>
+  <path d="M262 87C255 98 255 104 252 110M262 87C269 98 269 104 272 110"/>
+  <text x="40" y="272" font-family="Instrument Serif,serif" font-style="italic" font-size="20" fill="#09318D" stroke="none" text-anchor="middle">0</text>
+  <text x="262" y="132" font-family="Instrument Serif,serif" font-style="italic" font-size="20" fill="#09318D" stroke="none" text-anchor="middle">+10</text>
+</svg>
