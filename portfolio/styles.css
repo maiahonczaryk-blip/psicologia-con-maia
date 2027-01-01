@@ -891,7 +891,7 @@ body.has-panel .foot{opacity:0}
   .hubtext .logo-row .hand{font-size:20px}
   .hl svg{display:none!important}
 
-  .stage{order:2;position:relative;inset:auto;width:100%;padding:8px 18px 12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;pointer-events:auto;z-index:2}
+  .stage{order:2;position:relative;inset:auto;width:100%;padding:8px 18px calc(108px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;pointer-events:auto;z-index:2}
   .orbit,.deco,.av,.pi1,.pi2,.pi3{display:none!important}
   .me{grid-column:1/-1;position:relative!important;left:auto!important;top:auto!important;width:168px!important;height:216px!important;margin:2px auto 6px;order:-1}
   .me figcaption{left:50%;bottom:4px;transform:translateX(-50%) rotate(-3deg);font-size:19px}
