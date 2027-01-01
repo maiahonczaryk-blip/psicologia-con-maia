@@ -11,20 +11,20 @@ html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{font-family:'Instrument Sans',Helvetica,Arial,sans-serif;font-weight:400;color:var(--ink);font-size:8.4pt;line-height:1.42;background:#fff}
 a{color:inherit;text-decoration:none;border-bottom:.2mm solid rgba(9,49,141,.35)}
 .page{width:210mm;height:297mm;overflow:hidden;position:relative;display:flex;flex-direction:column}
-.head{background:var(--soft);height:36mm;padding:6.5mm 14mm 0 14mm;position:relative;flex:none}
-.head .txt{width:150mm}
-h1{font-size:28pt;font-weight:400;color:var(--blue);line-height:1;letter-spacing:-.01em}
-.role{font-size:9.2pt;color:var(--rose);margin:2mm 0 3mm;font-weight:600;line-height:1.35}
-.ct{font-size:8pt;line-height:1.6;color:var(--ink)}
+.head{background:var(--soft);padding:6mm 14mm 4.5mm 14mm;position:relative;flex:none}
+.head .txt{width:146mm}
+h1{font-size:27pt;font-weight:400;color:var(--blue);line-height:1;letter-spacing:-.01em}
+.role{font-size:9pt;color:var(--rose);margin:1.8mm 0 2.6mm;font-weight:600;line-height:1.35}
+.ct{font-size:8pt;line-height:1.58;color:var(--ink)}
 .ct span+span::before{content:"  |  ";color:var(--mut)}
 .ct b{font-weight:600;color:var(--blue)}
-.photo{position:absolute;right:13mm;bottom:0;height:32.5mm}
+.photo{position:absolute;right:14mm;bottom:0;height:35mm}
 .photo img{display:block;height:100%;width:auto}
-.body{padding:4.5mm 14mm 0 14mm;flex:1;display:flex;flex-direction:column}
-.bot{flex:none;height:13mm;background:var(--soft);padding:0 14mm;display:flex;align-items:center;justify-content:space-between;gap:6mm}
+.body{padding:4.2mm 14mm 0 14mm;flex:1;display:flex;flex-direction:column}
+.bot{flex:none;height:14.5mm;background:var(--soft);padding:0 14mm;display:flex;align-items:center;justify-content:space-between;gap:6mm}
 .bot .tx{font-size:8.4pt;color:var(--ink);line-height:1.35}
 .bot .tx b{display:block;font-size:9.4pt;color:var(--blue);font-weight:600}
-.bot a.btn{border:0;background:var(--blue);color:#fff;font-weight:600;font-size:9.2pt;padding:3mm 6.5mm;border-radius:99mm;box-shadow:.9mm .9mm 0 var(--rose);white-space:nowrap}
+.bot a.btn{border:0;background:var(--blue);color:#fff;font-weight:600;font-size:9pt;padding:2.6mm 6mm;border-radius:99mm;box-shadow:.8mm .8mm 0 var(--rose);white-space:nowrap}
 .sec{display:flex;align-items:center;gap:3.2mm;margin:.6mm 0 2.4mm}
 .sec h2{font-size:10pt;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
 .sec::after{content:"";flex:1;height:.35mm;background:var(--line)}
