@@ -855,3 +855,22 @@ body.has-panel .foot{opacity:0}
 
 .edu-grid .ecard.certs{grid-column:1/-1;rotate:-.5deg}
 .edu-grid .ecard.certs h3{font-size:22px}
+
+/* ---------- cifras: número grande y desglose por empresa ---------- */
+.cifras{display:grid;grid-template-columns:auto 1fr;gap:14px 30px;align-items:center;background:#fff;border:1.5px solid var(--blue);border-radius:14px;padding:18px 24px;box-shadow:4px 5px 0 var(--sun);margin:2px 0 20px}
+.cifras .big{display:flex;flex-direction:column;padding-right:28px;border-right:1.5px dashed rgba(9,49,141,.25)}
+.cifras .big b{font-family:var(--serif);font-weight:400;font-size:clamp(52px,6vw,72px);line-height:1;color:var(--blue)}
+.cifras .big span{font-size:14px;line-height:1.3;max-width:150px;margin-top:4px}
+.cifras ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cifras li b{display:block;font-family:var(--serif);font-weight:400;font-size:38px;line-height:1;color:var(--blue)}
+.cifras li span{display:block;font-size:14px;font-weight:600;color:var(--ink);margin-top:3px}
+.cifras li small{display:block;font-size:12px;color:var(--muted)}
+.hitos.four{grid-template-columns:repeat(4,1fr)}
+.hitos.four .hito,.hitos.four .hito:nth-child(n+4){grid-column:span 1}
+@media(max-width:1100px){
+  .cifras{grid-template-columns:1fr;padding:16px 18px}
+  .cifras .big{flex-direction:row;align-items:center;gap:14px;padding:0 0 12px;border-right:0;border-bottom:1.5px dashed rgba(9,49,141,.25)}
+  .cifras ul{grid-template-columns:repeat(3,1fr)}
+  .cifras li b{font-size:28px}
+  .hitos.four{grid-template-columns:1fr 1fr}.hitos.four .hito:last-child{grid-column:span 1}
+}

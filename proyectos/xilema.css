@@ -146,3 +146,6 @@ body::after{background:var(--pink);opacity:.45}
 }
 
 .rcard .prev{display:inline-block;margin-left:8px;border:1px solid rgba(9,49,141,.4);color:var(--blue);padding:1px 10px;border-radius:99px;font-size:11px;letter-spacing:.08em;text-transform:none}
+
+.cifras{box-shadow:none!important;border-width:1px;border-color:rgba(9,49,141,.3);border-radius:4px;background:#fff}
+.cifras .big{border-color:rgba(9,49,141,.25)}
