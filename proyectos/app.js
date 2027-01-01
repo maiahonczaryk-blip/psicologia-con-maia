@@ -136,7 +136,7 @@
   }
   addEventListener('load', () => {
     const h = location.hash.replace('#', '');
-    if (order.includes(h)) setTimeout(() => go(h), 2800);
+    if (order.includes(h)) setTimeout(() => go(h), 300);
   });
   setActive('inicio');
 
